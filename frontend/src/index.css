@@ -1,0 +1,41 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-sea-green: #06D6A0;
+  --color-marigold: #FFC145;
+  --color-coral: #F78C6B;
+  --color-cerulean: #118AB2;
+  --color-raspberry: #EF476F;
+  --color-midnight: #073B4C;
+  --color-sea-mist: #CDD8DB;
+  --color-bg: #F0F4F5;
+  --color-card: #ffffff;
+  --font-main: 'Instrument Sans', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-midnight);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-main);
+}
+
+input, select, textarea {
+  font-family: var(--font-main);
+}
