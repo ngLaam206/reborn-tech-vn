@@ -1,0 +1,14 @@
+{
+  "name": "take-ownership",
+  "private": true,
+  "workspaces": ["frontend"],
+  "scripts": {
+    "postinstall": "uv sync",
+    "dev": "concurrently -n backend,frontend -c cyan,green \"uv run uvicorn backend.main:app --reload --port 8000\" \"npm run dev --workspace=frontend\"",
+    "seed": "uv run python -m backend.seed",
+    "test": "concurrently --kill-others-on-fail -n backend,frontend -c cyan,green \"uv run pytest backend/tests -v\" \"npm run test --workspace=frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
